@@ -1,63 +1,1155 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="BESRI Renewables – Corporate Communication strategy for SDG 13 Climate Action">
-<title>BESRI Renewables | Climate Action</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BESRI Renewables | Powering India's Transition</title>
+
+<meta name="description"
+content="BESRI Renewables is committed to advancing clean energy, climate action, responsible growth and meaningful community partnerships.">
+
 <style>
-:root{--teal:#173f3a;--green:#3f8b62;--lime:#9ecb8f;--gold:#f2aa31;--bg:#f5f7f4;--ink:#1d2926;--muted:#61706b;--white:#fff;--line:#dbe4df}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}img{max-width:100%;height:auto;display:block}a{text-decoration:none;color:inherit}.wrap{width:min(1180px,92%);margin:auto}
-.top{background:#102e2a;color:#dce8e3;font-size:12px}.top .wrap{display:flex;justify-content:space-between;padding:8px 0;gap:15px}
-nav{background:rgba(255,255,255,.97);position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:1.5px;color:var(--teal)}.brand img{width:52px;height:52px;object-fit:contain}.brand small{display:block;font-size:8px;letter-spacing:2px;color:var(--muted)}.links{display:flex;gap:22px;font-size:13px;font-weight:700}.links a:hover{color:var(--green)}
-.hero{background:linear-gradient(115deg,rgba(14,54,49,.97),rgba(29,91,67,.91));color:white;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:600px;height:600px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-200px;top:-150px}.hero .wrap{min-height:630px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:50px;padding:60px 0}.eyebrow{color:#ffd47b;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(48px,7vw,88px);line-height:.98;margin:15px 0 22px;letter-spacing:-2px}.hero p{font-size:18px;max-width:720px;color:#dbe9e4}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:13px 19px;border-radius:5px;font-weight:800;font-size:14px}.primary{background:var(--gold);color:#173f3a}.ghost{border:1px solid rgba(255,255,255,.55)}.hero-panel{position:relative;z-index:2;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:28px;border-radius:20px}.hero-panel img{width:190px;margin:auto;background:white;border-radius:50%;padding:10px}.hero-panel h2{text-align:center;margin:12px 0 0;font-size:34px}.hero-panel p{font-size:14px;text-align:center}
-.stats{margin-top:-54px;position:relative;z-index:4}.statgrid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:12px;box-shadow:0 20px 45px rgba(16,46,42,.15);overflow:hidden}.stat{padding:25px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font-size:30px;color:var(--green)}.stat span{font-size:12px;color:var(--muted)}
-section{padding:88px 0}.tag{color:var(--green);font-size:11px;letter-spacing:2px;font-weight:900;text-transform:uppercase}.title{font-size:clamp(32px,4vw,54px);line-height:1.08;margin:10px 0 16px;letter-spacing:-1px;color:var(--teal)}.lead{font-size:17px;color:var(--muted);max-width:860px}.two{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}.quote{border-left:5px solid var(--gold);padding-left:22px;font-size:20px;font-weight:700;color:var(--teal)}
-.dark{background:var(--teal);color:white}.dark .title{color:white}.dark .lead{color:#d5e3de}.targets{display:grid;grid-template-columns:1fr 1fr;gap:14px}.target{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:18px;border-radius:10px}.target b{display:block;color:#ffd47b;margin-bottom:5px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.pillar{background:white;border:1px solid var(--line);padding:25px;border-radius:12px}.pillar .n{font-size:12px;color:var(--green);font-weight:900}.pillar h3{color:var(--teal);margin:10px 0}.pillar p{font-size:14px;color:var(--muted)}
-.visuals{background:#edf4f0}.visual-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:32px}.visual{background:white;border:1px solid var(--line);border-radius:14px;padding:16px}.visual img{width:100%;border-radius:8px}.visual h3{font-size:15px;color:var(--teal);margin:14px 0 3px}.visual p{margin:0;font-size:13px;color:var(--muted)}
-.impact{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}.impact-main{background:linear-gradient(135deg,var(--green),var(--teal));color:white;padding:40px;border-radius:16px}.impact-main .big{font-size:64px;font-weight:900;line-height:1}.impact-main p{color:#e1eee8}.kpis{display:grid;gap:12px}.kpi{background:#fff;border:1px solid var(--line);padding:18px 20px;border-left:5px solid var(--gold);border-radius:8px}.kpi b{font-size:20px;color:var(--green)}
-.csr{background:#fff7e9}.csrgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.csrbox{background:white;padding:24px;border-radius:12px;border-top:4px solid var(--gold);box-shadow:0 8px 25px rgba(40,70,60,.05)}.csrbox span{font-size:24px}.csrbox h3{font-size:16px;color:var(--teal)}
-.commgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.comm{background:white;border:1px solid var(--line);border-radius:12px;padding:24px}.comm small{font-weight:900;letter-spacing:1px;color:var(--green)}.comm h3{color:var(--teal);margin:7px 0}.comm ul{padding-left:18px;color:var(--muted);font-size:14px}
-.road{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.year{background:white;border:1px solid var(--line);padding:26px;border-radius:12px}.year b{font-size:26px;color:var(--green)}
-.cta{margin:30px auto 80px;width:min(1180px,92%);background:linear-gradient(115deg,#102e2a,#286b55);color:white;padding:60px;border-radius:20px;text-align:center}.cta h2{font-size:38px;line-height:1.1;margin:8px auto;max-width:800px}.cta p{color:#d8e8e2;max-width:700px;margin:12px auto 24px}
-footer{background:#102e2a;color:#b8cac3;padding:45px 0}.foot{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:30px}.foot h4{color:white;margin-top:0}.foot a{display:block;font-size:13px;margin:7px 0}.note{border-top:1px solid rgba(255,255,255,.13);margin-top:25px;padding-top:18px;font-size:11px}
-@media(max-width:900px){.links{display:none}.hero .wrap,.two,.impact{grid-template-columns:1fr}.hero .wrap{min-height:auto;padding:80px 0}.hero-panel{display:none}.statgrid,.csrgrid{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.foot{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){section{padding:60px 0}.top .wrap{font-size:10px}.top span:last-child{display:none}.statgrid,.targets,.visual-grid,.csrgrid,.commgrid,.road,.foot{grid-template-columns:1fr}.stats{margin-top:0}.stat{border-right:0;border-bottom:1px solid var(--line)}.hero h1{font-size:50px}.cta{padding:42px 24px}.cta h2{font-size:30px}}
+:root{
+    --dark:#123b36;
+    --green:#3f8b62;
+    --light-green:#eaf4ee;
+    --gold:#f2a93b;
+    --cream:#f6f8f5;
+    --white:#ffffff;
+    --text:#1f2d29;
+    --muted:#66736f;
+    --border:#dce5e0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:var(--cream);
+    color:var(--text);
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+.container{
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+/* TOP BAR */
+
+.topbar{
+    background:#0d2b27;
+    color:#dce8e3;
+    font-size:12px;
+}
+
+.topbar .container{
+    display:flex;
+    justify-content:space-between;
+    padding:8px 0;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:white;
+    border-bottom:1px solid var(--border);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.nav-container{
+    height:80px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:55px;
+    height:55px;
+    object-fit:contain;
+}
+
+.logo-text{
+    font-weight:900;
+    font-size:22px;
+    letter-spacing:1px;
+    color:var(--dark);
+}
+
+.logo-text span{
+    display:block;
+    font-size:8px;
+    letter-spacing:2px;
+    color:var(--muted);
+}
+
+.nav-links{
+    display:flex;
+    gap:24px;
+    align-items:center;
+}
+
+.nav-links a{
+    font-size:13px;
+    font-weight:700;
+    color:var(--dark);
+}
+
+.nav-links a:hover{
+    color:var(--green);
+}
+
+.nav-button{
+    background:var(--dark);
+    color:white !important;
+    padding:10px 15px;
+    border-radius:5px;
+}
+
+/* HERO */
+
+.hero{
+    min-height:650px;
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        115deg,
+        rgba(13,49,44,.97),
+        rgba(34,105,77,.88)
+    );
+
+    color:white;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:600px;
+    height:600px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:50%;
+    right:-180px;
+    bottom:-250px;
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1.3fr .7fr;
+    gap:60px;
+    align-items:center;
+}
+
+.eyebrow{
+    color:#ffd57e;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.hero h1{
+    font-size:clamp(48px,6vw,80px);
+    line-height:1;
+    margin:18px 0;
+    max-width:850px;
+}
+
+.hero p{
+    font-size:18px;
+    color:#dce9e4;
+    max-width:700px;
+}
+
+.hero-buttons{
+    margin-top:30px;
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 20px;
+    font-weight:bold;
+    border-radius:5px;
+    display:inline-block;
+    transition:.2s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.btn-primary{
+    background:var(--gold);
+    color:var(--dark);
+}
+
+.btn-outline{
+    border:1px solid rgba(255,255,255,.6);
+    color:white;
+}
+
+/* HERO CARD */
+
+.hero-card{
+    background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.18);
+    padding:30px;
+    border-radius:18px;
+    backdrop-filter:blur(10px);
+}
+
+.hero-card img{
+    width:150px;
+    margin:auto;
+    background:white;
+    padding:10px;
+    border-radius:50%;
+}
+
+.hero-card h2{
+    text-align:center;
+    margin-top:15px;
+    font-size:34px;
+}
+
+.hero-card p{
+    text-align:center;
+    font-size:14px;
+}
+
+/* STATS */
+
+.stats{
+    margin-top:-60px;
+    position:relative;
+    z-index:10;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+}
+
+.stat{
+    padding:25px;
+    border-right:1px solid var(--border);
+}
+
+.stat:last-child{
+    border:none;
+}
+
+.stat strong{
+    display:block;
+    font-size:30px;
+    color:var(--green);
+}
+
+.stat span{
+    font-size:12px;
+    color:var(--muted);
+}
+
+/* GENERAL */
+
+section{
+    padding:90px 0;
+}
+
+.section-tag{
+    color:var(--green);
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.section-title{
+    font-size:clamp(34px,4vw,55px);
+    line-height:1.1;
+    color:var(--dark);
+    margin:10px 0 18px;
+}
+
+.section-lead{
+    color:var(--muted);
+    font-size:17px;
+    max-width:850px;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:35px;
+}
+
+.card{
+    background:white;
+    padding:28px;
+    border-radius:12px;
+    border:1px solid var(--border);
+    transition:.25s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.card-number{
+    color:var(--green);
+    font-size:12px;
+    font-weight:bold;
+}
+
+.card h3{
+    color:var(--dark);
+    margin:12px 0;
+}
+
+.card p{
+    color:var(--muted);
+    font-size:14px;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:15px;
+    color:var(--green);
+    font-size:13px;
+    font-weight:bold;
+}
+
+/* SDG SECTION */
+
+.sdg-section{
+    background:var(--dark);
+    color:white;
+}
+
+.sdg-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.sdg-section .section-title{
+    color:white;
+}
+
+.sdg-section .section-lead{
+    color:#d6e4de;
+}
+
+.sdg-boxes{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.sdg-box{
+    padding:20px;
+    border-radius:10px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+}
+
+.sdg-box strong{
+    display:block;
+    color:#ffd57e;
+    margin-bottom:5px;
+}
+
+/* CSR */
+
+.csr-section{
+    background:#f0f6f2;
+}
+
+.csr-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+    margin-top:35px;
+}
+
+.csr-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    border-top:4px solid var(--gold);
+    transition:.25s;
+}
+
+.csr-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.csr-card .icon{
+    font-size:30px;
+}
+
+.csr-card h3{
+    color:var(--dark);
+    margin:12px 0;
+}
+
+.csr-card p{
+    font-size:13px;
+    color:var(--muted);
+}
+
+.csr-card a{
+    display:inline-block;
+    margin-top:15px;
+    color:var(--green);
+    font-size:13px;
+    font-weight:bold;
+}
+
+/* VISUALS */
+
+.visual-section{
+    background:white;
+}
+
+.visual-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+    margin-top:35px;
+}
+
+.visual-card{
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:15px;
+    background:white;
+}
+
+.visual-card img{
+    width:100%;
+    border-radius:8px;
+}
+
+.visual-card h3{
+    margin:15px 0 5px;
+    color:var(--dark);
+}
+
+.visual-card p{
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* CTA */
+
+.cta{
+    width:min(1180px,92%);
+    margin:30px auto 80px;
+    padding:65px 8%;
+    text-align:center;
+    border-radius:20px;
+    background:linear-gradient(115deg,#123b36,#2b7058);
+    color:white;
+}
+
+.cta h2{
+    font-size:42px;
+    line-height:1.1;
+    margin:10px auto;
+    max-width:800px;
+}
+
+.cta p{
+    color:#d7e7e0;
+    max-width:700px;
+    margin:15px auto 25px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0d2b27;
+    color:#b9cbc4;
+    padding:50px 0;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr repeat(3,1fr);
+    gap:30px;
+}
+
+footer h4{
+    color:white;
+    margin-bottom:15px;
+}
+
+footer a{
+    display:block;
+    font-size:13px;
+    margin:8px 0;
+}
+
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+    font-weight:bold;
+}
+
+.footer-logo img{
+    width:55px;
+    background:white;
+    border-radius:50%;
+}
+
+.footer-note{
+    border-top:1px solid rgba(255,255,255,.12);
+    margin-top:30px;
+    padding-top:20px;
+    font-size:11px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero-grid,
+    .sdg-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-card{
+        display:none;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .csr-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .topbar .container{
+        flex-direction:column;
+        gap:4px;
+    }
+
+    .stats{
+        margin-top:0;
+    }
+
+    .stats-grid,
+    .csr-grid,
+    .sdg-boxes,
+    .visual-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    section{
+        padding:60px 0;
+    }
+
+}
 </style>
 </head>
+
 <body>
-<div class="top"><div class="wrap"><span>Powering India's Transition, One Watt at a Time</span><span>Corporate Communication • CSR • SDG 13 Climate Action</span></div></div>
-<nav><div class="wrap nav"><a class="brand" href="#home"><img src="assets/besri-logo.png" alt="BESRI Renewables logo"><span>BESRI<small>RENEWABLES</small></span></a><div class="links"><a href="#about">About</a><a href="#sdg">SDG 13</a><a href="#impact">Impact</a><a href="#csr">CSR</a><a href="#communication">Communication</a><a href="#media">Media</a></div></div></nav>
 
-<header class="hero" id="home"><div class="wrap"><div><div class="eyebrow">Climate Action. Clearly Communicated.</div><h1>Renewable energy with evidence at its core.</h1><p>BESRI Renewables is a corporate communication case built around SDG 13. We develop the idea that climate communication becomes credible only when claims are specific, measurable and open to stakeholder scrutiny.</p><div class="actions"><a class="btn primary" href="#sdg">Explore SDG 13</a><a class="btn ghost" href="#media">Media Centre</a></div></div><aside class="hero-panel"><img src="assets/besri-logo.png" alt="BESRI logo"><h2>SDG 13</h2><p>Climate Action is not a side initiative. For BESRI, it is connected directly to what the business builds, generates and reports.</p></aside></div></header>
+<!-- TOP BAR -->
 
-<div class="wrap stats"><div class="statgrid"><div class="stat"><strong>450 MW</strong><span>Illustrative FY27 contracted portfolio</span></div><div class="stat"><strong>0.52 Mt</strong><span>Estimated annual CO₂e avoided</span></div><div class="stat"><strong>100%</strong><span>Sites under climate-risk engineering review</span></div><div class="stat"><strong>55%</strong><span>Local hiring at operating sites</span></div></div></div>
+<div class="topbar">
+    <div class="container">
+        <span>Powering India's Transition, One Watt at a Time</span>
+        <span>Climate Action • Responsible Growth • Community Partnerships</span>
+    </div>
+</div>
 
-<section id="about"><div class="wrap two"><div><div class="tag">About BESRI</div><h2 class="title">Designed around renewable power and responsible communication.</h2><p class="lead">BESRI Renewables Private Limited is a hypothetical independent power producer created for an academic Corporate Communication project. The company model focuses on utility-scale solar, wind, hybrid generation and battery energy storage across India.</p><div class="card" style="margin-top:25px"><div class="quote">“Clean energy and grid reliability are not a trade-off but a shared outcome of good engineering and honest communication.”</div></div></div><div class="card"><h3>Our communication principles</h3><p><b>Additionality</b> — projects should add new clean capacity.</p><p><b>Verifiability</b> — climate claims should be backed by metered data and assurance.</p><p><b>Grid citizenship</b> — assets should support reliability and resilience.</p><p><b>Local partnership</b> — community engagement should be consent-first and two-way.</p><p><b>Plain communication</b> — disclosures should be written for the stakeholder reading them.</p></div></div></section>
+<!-- NAVIGATION -->
 
-<section class="dark" id="sdg"><div class="wrap two"><div><div class="tag" style="color:#ffd47b">Our SDG Commitment</div><h2 class="title">How BESRI connects business activity to SDG 13.</h2><p class="lead">For a renewable energy IPP, climate action is directly connected to the core product. BESRI's communication strategy translates SDG 13 into specific operational commitments rather than generic sustainability statements.</p></div><div class="targets"><div class="target"><b>13.1 — Resilience</b>Climate-risk engineering and resilient energy assets.</div><div class="target"><b>13.2 — Planning</b>Capital allocation aligned with climate policy and renewable targets.</div><div class="target"><b>13.3 — Awareness</b>Employee climate literacy and community engagement.</div><div class="target"><b>13.a & 13.b</b>Green finance, local capacity building and inclusive participation.</div></div></div></section>
+<nav>
 
-<section><div class="wrap"><div class="tag">Corporate Communication Strategy</div><h2 class="title">Different stakeholders need different conversations.</h2><p class="lead">The website acts as BESRI's central source of truth, while each stakeholder receives information through channels suited to their decision needs.</p><div class="grid3" style="margin-top:32px"><div class="pillar"><div class="n">01 • INVESTORS</div><h3>Evidence for decisions</h3><p>Climate KPIs, risk disclosures, capital allocation, investor calls and auditable reporting.</p></div><div class="pillar"><div class="n">02 • EMPLOYEES</div><h3>Purpose from within</h3><p>Climate literacy, internal campaigns, leadership communication and employee feedback.</p></div><div class="pillar"><div class="n">03 • COMMUNITIES</div><h3>Participation, not broadcasting</h3><p>Local-language information, consultations, advisory groups and accessible grievance redress.</p></div></div></div></section>
+<div class="container nav-container">
 
-<section class="visuals" id="media"><div class="wrap"><div class="tag">Data & Visual Storytelling</div><h2 class="title">Visual assets taken directly from the project report.</h2><p class="lead">All charts and diagrams below are extracted from the BESRI SDG 13 Corporate Communication Report and are included as local website assets so they load reliably.</p><div class="visual-grid">
-<div class="visual"><img src="assets/global-renewable-capacity-mix.png" alt="Global renewable power capacity mix"><h3>Global Renewable Power Capacity Mix</h3><p>Visualises the global renewable capacity mix at the end of 2025.</p></div>
-<div class="visual"><img src="assets/india-renewable-growth.png" alt="India renewable energy capacity growth"><h3>India's Renewable Energy Growth Trajectory</h3><p>Shows growth from FY2014 through the 2030 national target.</p></div>
-<div class="visual"><img src="assets/portfolio-growth-plan.png" alt="BESRI portfolio growth plan"><h3>BESRI Illustrative Portfolio Growth Plan</h3><p>Illustrative capacity roadmap from FY27 through FY32.</p></div>
-<div class="visual"><img src="assets/avoided-emissions-trajectory.png" alt="BESRI avoided emissions trajectory"><h3>Avoided-Emissions Trajectory</h3><p>Illustrates the projected growth in annual avoided emissions.</p></div>
-<div class="visual"><img src="assets/leadership-governance-structure.png" alt="BESRI leadership and governance structure"><h3>Leadership & Governance Structure</h3><p>Corporate governance supporting sustainability and communications oversight.</p></div>
-<div class="visual"><img src="assets/stakeholder-communication-architecture.png" alt="BESRI stakeholder communication architecture"><h3>Stakeholder Communication Architecture</h3><p>Maps differentiated communication around the BESRI corporate hub.</p></div>
-</div></div></section>
+<a href="index.html" class="logo">
 
-<section id="impact"><div class="wrap"><div class="tag">Impact Dashboard</div><h2 class="title">What BESRI communicates — and how it measures it.</h2><div class="impact" style="margin-top:30px"><div class="impact-main"><div class="big">0.52 Mt</div><h2>CO₂e avoided annually</h2><p>Illustrative FY27 avoided emissions based on generation data and applicable grid emission factors. The communication principle is simple: publish the methodology alongside the claim.</p></div><div class="kpis"><div class="kpi"><b>450 MW</b><br>Illustrative base-year contracted portfolio.</div><div class="kpi"><b>2,080 MW</b><br>Illustrative FY30 capacity target.</div><div class="kpi"><b>2.24 Mt CO₂e</b><br>Illustrative annual avoided-emissions target by FY30.</div></div></div></div></section>
+<img src="assets/besri-logo.png" alt="BESRI Renewables Logo">
 
-<section class="csr" id="csr"><div class="wrap"><div class="tag">CSR & Community Engagement</div><h2 class="title">Building with communities, not simply near them.</h2><div class="csrgrid" style="margin-top:30px"><div class="csrbox"><span>🤝</span><h3>Local Employment</h3><p>Local hiring and skills development connected to project construction and operations.</p></div><div class="csrbox"><span>🌱</span><h3>Climate Literacy</h3><p>Awareness sessions linking local participation with climate action and clean energy.</p></div><div class="csrbox"><span>🗣️</span><h3>Community Dialogue</h3><p>Pre-construction consultations and structured advisory groups around project sites.</p></div><div class="csrbox"><span>☎️</span><h3>Grievance Redress</h3><p>Accessible feedback channels with acknowledgement and follow-up expectations.</p></div></div></div></section>
+<div class="logo-text">
+BESRI
+<span>RENEWABLES</span>
+</div>
 
-<section id="communication"><div class="wrap"><div class="tag">Stakeholder Channels</div><h2 class="title">Corporate communication as a two-way system.</h2><div class="commgrid" style="margin-top:30px"><div class="comm"><small>INVESTORS & LENDERS</small><h3>Investor-grade disclosure</h3><ul><li>Annual sustainability reporting</li><li>Quarterly climate KPI updates</li><li>ESG data and management Q&A</li></ul></div><div class="comm"><small>EMPLOYEES</small><h3>Internal engagement</h3><ul><li>Climate Connect platform</li><li>Climate and ethics training</li><li>Town halls and innovation challenges</li></ul></div><div class="comm"><small>COMMUNITIES</small><h3>Accessible local communication</h3><ul><li>Site information centres</li><li>Local-language materials</li><li>Advisory groups and grievance channels</li></ul></div><div class="comm"><small>MEDIA & PUBLIC</small><h3>Credibility over publicity</h3><ul><li>Website as source of truth</li><li>Press releases and media Q&A</li><li>Platform-specific social storytelling</li></ul></div></div></div></section>
+</a>
 
-<section><div class="wrap"><div class="tag">Three-Year Roadmap</div><h2 class="title">Scale capacity. Scale credibility with it.</h2><div class="road" style="margin-top:30px"><div class="year"><b>FY28</b><h3>Foundation</h3><p>Build stronger climate data, internal communication and community engagement systems.</p></div><div class="year"><b>FY29</b><h3>Scale</h3><p>Deepen investor, customer and supplier engagement while expanding third-party review.</p></div><div class="year"><b>FY30</b><h3>Leadership</h3><p>Target 2,080 MW and 2.24 Mt CO₂e avoided with stronger assurance and stakeholder participation.</p></div></div></div></section>
+<div class="nav-links">
 
-<div class="cta"><div class="tag" style="color:#ffd47b">Corporate Communication in Action</div><h2>Climate communication is strongest when stakeholders can question it.</h2><p>From the corporate website and sustainability report to investor Q&A, employee town halls and community advisory groups, BESRI treats communication as dialogue rather than one-way promotion.</p><a class="btn primary" href="#home">Back to Top</a></div>
+<a href="about.html">About</a>
+<a href="sdg13.html">Climate & SDG 13</a>
+<a href="projects.html">Projects</a>
+<a href="csr.html">CSR</a>
+<a href="initiatives.html">Initiatives</a>
+<a href="newsroom.html">Media</a>
 
-<footer><div class="wrap foot"><div><div class="brand" style="color:white"><img src="assets/besri-logo.png" alt=""><span>BESRI<small style="color:#b9ccc4">RENEWABLES</small></span></div><p>Powering India's Transition, One Watt at a Time.</p></div><div><h4>Company</h4><a href="#about">About BESRI</a><a href="#impact">Impact</a><a href="#sdg">Sustainability</a></div><div><h4>Stakeholders</h4><a href="#communication">Investors</a><a href="#csr">Communities & CSR</a><a href="#communication">Employees</a></div><div><h4>Media</h4><a href="#media">Data Visuals</a><a href="#media">Corporate Stories</a><a href="#home">Contact</a></div></div><div class="wrap note">Academic website prototype based on the BESRI Renewables Private Limited — SDG 13 Corporate Communication Report. BESRI is a fictitious company created solely for an academic Corporate Communication exercise. Company-specific figures shown are illustrative.</div></footer>
-</body></html>
+<a href="contact.html" class="nav-button">
+Contact
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+
+<div class="container hero-grid">
+
+<div>
+
+<div class="eyebrow">
+Climate Action • Renewable Energy • Responsible Growth
+</div>
+
+<h1>
+Powering India's transition.<br>
+Building trust with every project.
+</h1>
+
+<p>
+BESRI Renewables develops and advances clean energy solutions
+while building long-term partnerships with communities, employees,
+investors and other stakeholders. Our approach combines responsible
+growth, transparent communication and measurable climate action.
+</p>
+
+<div class="hero-buttons">
+
+<a href="sdg13.html" class="btn btn-primary">
+Explore Our Climate Commitment
+</a>
+
+<a href="csr.html" class="btn btn-outline">
+Explore Our CSR Initiatives
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-card">
+
+<img src="assets/besri-logo.png" alt="BESRI Renewables">
+
+<h2>SDG 13</h2>
+
+<p>
+Climate action is integrated into how we develop projects,
+manage risk, engage stakeholders and create long-term value.
+</p>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- IMPACT STATS -->
+
+<div class="container stats">
+
+<div class="stats-grid">
+
+<div class="stat">
+<strong>450 MW</strong>
+<span>Renewable energy portfolio</span>
+</div>
+
+<div class="stat">
+<strong>0.52 Mt</strong>
+<span>Annual CO₂e emissions avoided</span>
+</div>
+
+<div class="stat">
+<strong>55%</strong>
+<span>Local participation across operating sites</span>
+</div>
+
+<div class="stat">
+<strong>100%</strong>
+<span>Projects assessed for climate resilience</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section>
+
+<div class="container">
+
+<div class="section-tag">
+Who We Are
+</div>
+
+<h2 class="section-title">
+Renewable energy with responsibility at its core.
+</h2>
+
+<p class="section-lead">
+BESRI Renewables is an independent renewable energy company
+committed to accelerating India's transition towards a cleaner,
+more resilient energy future. We combine renewable energy development
+with responsible environmental stewardship, transparent communication
+and meaningful engagement with the communities connected to our projects.
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="card-number">
+01 • OUR BUSINESS
+</div>
+
+<h3>Renewable Energy</h3>
+
+<p>
+Developing solar, wind, hybrid projects and energy storage
+solutions that support India's evolving clean-energy needs.
+</p>
+
+<a href="projects.html">Explore Projects →</a>
+
+</div>
+
+<div class="card">
+
+<div class="card-number">
+02 • OUR COMMITMENT
+</div>
+
+<h3>Climate Action</h3>
+
+<p>
+Integrating climate considerations into project development,
+business planning, risk management and long-term decision making.
+</p>
+
+<a href="sdg13.html">Explore Our Climate Strategy →</a>
+
+</div>
+
+<div class="card">
+
+<div class="card-number">
+03 • OUR COMMUNITIES
+</div>
+
+<h3>CSR & Partnerships</h3>
+
+<p>
+Creating local opportunities through employment, skills development,
+climate literacy and meaningful community engagement.
+</p>
+
+<a href="csr.html">Explore CSR →</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SDG 13 -->
+
+<section class="sdg-section">
+
+<div class="container sdg-grid">
+
+<div>
+
+<div class="section-tag" style="color:#ffd57e">
+Our Climate Commitment
+</div>
+
+<h2 class="section-title">
+Climate action integrated into the way we grow.
+</h2>
+
+<p class="section-lead">
+Our approach connects renewable energy development with climate resilience,
+responsible planning, stakeholder awareness and transparent communication.
+</p>
+
+<br>
+
+<a href="sdg13.html" class="btn btn-primary">
+Explore Climate & SDG 13
+</a>
+
+</div>
+
+<div class="sdg-boxes">
+
+<div class="sdg-box">
+<strong>13.1 — Resilience</strong>
+Climate-risk assessment and resilient project planning.
+</div>
+
+<div class="sdg-box">
+<strong>13.2 — Planning</strong>
+Climate considerations integrated into business decisions.
+</div>
+
+<div class="sdg-box">
+<strong>13.3 — Awareness</strong>
+Climate literacy and stakeholder engagement.
+</div>
+
+<div class="sdg-box">
+<strong>Long-Term Value</strong>
+Responsible growth supported by measurable environmental outcomes.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CSR -->
+
+<section class="csr-section">
+
+<div class="container">
+
+<div class="section-tag">
+CSR & Community Partnerships
+</div>
+
+<h2 class="section-title">
+Creating value beyond the energy we generate.
+</h2>
+
+<p class="section-lead">
+Our community initiatives focus on participation, local opportunity,
+knowledge sharing and accessible communication throughout the lifecycle
+of our renewable energy projects.
+</p>
+
+<div class="csr-grid">
+
+<div class="csr-card">
+
+<div class="icon">👷</div>
+
+<h3>Local Futures</h3>
+
+<p>
+Supporting local employment, skills development and participation
+in renewable energy opportunities.
+</p>
+
+<a href="initiatives.html">Learn More →</a>
+
+</div>
+
+<div class="csr-card">
+
+<div class="icon">🌱</div>
+
+<h3>Climate Literacy</h3>
+
+<p>
+Building awareness around climate change, renewable energy
+and the transition towards a cleaner future.
+</p>
+
+<a href="initiatives.html">Learn More →</a>
+
+</div>
+
+<div class="csr-card">
+
+<div class="icon">🤝</div>
+
+<h3>Community Partnerships</h3>
+
+<p>
+Creating structured opportunities for dialogue, consultation
+and long-term community participation.
+</p>
+
+<a href="community.html">Learn More →</a>
+
+</div>
+
+<div class="csr-card">
+
+<div class="icon">🗣️</div>
+
+<h3>BESRI Listens</h3>
+
+<p>
+Accessible channels that allow stakeholders to raise concerns,
+share feedback and stay connected.
+</p>
+
+<a href="grievance.html">Learn More →</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DATA VISUALS -->
+
+<section class="visual-section">
+
+<div class="container">
+
+<div class="section-tag">
+Climate Insights
+</div>
+
+<h2 class="section-title">
+Measuring progress. Communicating impact.
+</h2>
+
+<p class="section-lead">
+We believe meaningful communication is supported by clear information,
+measurable progress and transparent reporting.
+</p>
+
+<div class="visual-grid">
+
+<div class="visual-card">
+
+<img src="assets/global-renewable-capacity-mix.png"
+alt="Global renewable capacity mix">
+
+<h3>Global Renewable Energy Landscape</h3>
+
+<p>
+A snapshot of the changing global energy mix and the growing
+role of renewable power.
+</p>
+
+</div>
+
+<div class="visual-card">
+
+<img src="assets/india-renewable-growth.png"
+alt="India renewable energy growth">
+
+<h3>India's Renewable Energy Transition</h3>
+
+<p>
+Tracking the continued expansion of renewable energy capacity
+across India.
+</p>
+
+</div>
+
+<div class="visual-card">
+
+<img src="assets/portfolio-growth-plan.png"
+alt="BESRI portfolio growth">
+
+<h3>Portfolio Growth</h3>
+
+<p>
+Our long-term approach to expanding renewable energy capacity
+responsibly and sustainably.
+</p>
+
+</div>
+
+<div class="visual-card">
+
+<img src="assets/avoided-emissions-trajectory.png"
+alt="Avoided emissions trajectory">
+
+<h3>Climate Impact</h3>
+
+<p>
+Renewable generation contributing to avoided emissions
+and a lower-carbon energy future.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<div class="cta">
+
+<div class="section-tag" style="color:#ffd57e">
+Our Responsibility
+</div>
+
+<h2>
+Building renewable energy is only part of the job.
+</h2>
+
+<p>
+How we communicate, listen, engage and create value with
+stakeholders is equally important to the way we grow.
+</p>
+
+<a href="csr.html" class="btn btn-primary">
+Explore Our CSR & Community Work
+</a>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+
+<div class="footer-logo">
+
+<img src="assets/besri-logo.png" alt="BESRI Logo">
+
+<span>BESRI RENEWABLES</span>
+
+</div>
+
+<p style="margin-top:15px;font-size:13px">
+Powering India's transition towards a cleaner,
+more resilient energy future.
+</p>
+
+</div>
+
+<div>
+
+<h4>Company</h4>
+
+<a href="about.html">About BESRI</a>
+<a href="projects.html">Our Projects</a>
+<a href="sdg13.html">Climate & Sustainability</a>
+
+</div>
+
+<div>
+
+<h4>CSR & Communities</h4>
+
+<a href="csr.html">CSR Overview</a>
+<a href="initiatives.html">Our Initiatives</a>
+<a href="community.html">Community Engagement</a>
+<a href="grievance.html">Grievance Redress</a>
+
+</div>
+
+<div>
+
+<h4>Media & Insights</h4>
+
+<a href="newsroom.html">Newsroom</a>
+<a href="impact.html">Impact Dashboard</a>
+<a href="employees.html">People & Culture</a>
+
+</div>
+
+</div>
+
+<div class="container footer-note">
+
+© 2026 BESRI Renewables. All rights reserved.
+Building a cleaner, more resilient energy future through responsible
+renewable energy development, climate action and meaningful stakeholder engagement.
+
+</div>
+
+</footer>
+
+</body>
+</html>
