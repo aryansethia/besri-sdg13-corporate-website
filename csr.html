@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CSR & Community Partnerships | BESRI Renewables</title>
+
+<meta name="description"
+content="BESRI Renewables connects climate action with community participation, local opportunity and transparent stakeholder communication.">
+
+<style>
+
+:root{
+    --dark:#123b36;
+    --dark2:#0d2b27;
+    --green:#3f8b62;
+    --green-light:#eaf4ee;
+    --gold:#f2a93b;
+    --cream:#f6f8f5;
+    --white:#ffffff;
+    --text:#1f2d29;
+    --muted:#66736f;
+    --border:#dce5e0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:var(--cream);
+    color:var(--text);
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+.container{
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+/* ================= TOP BAR ================= */
+
+.topbar{
+    background:var(--dark2);
+    color:#d7e6df;
+    font-size:12px;
+}
+
+.topbar .container{
+    display:flex;
+    justify-content:space-between;
+    padding:8px 0;
+}
+
+/* ================= NAVIGATION ================= */
+
+nav{
+    height:82px;
+    background:white;
+    border-bottom:1px solid var(--border);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.nav-container{
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:56px;
+    height:56px;
+    object-fit:contain;
+}
+
+.logo-text{
+    font-size:22px;
+    font-weight:900;
+    letter-spacing:1px;
+    color:var(--dark);
+}
+
+.logo-text span{
+    display:block;
+    font-size:8px;
+    letter-spacing:2px;
+    color:var(--muted);
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.nav-links a{
+    font-size:13px;
+    font-weight:700;
+    color:var(--dark);
+    transition:.2s;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+    color:var(--green);
+}
+
+.nav-button{
+    background:var(--dark);
+    color:white !important;
+    padding:10px 16px;
+    border-radius:5px;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:620px;
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(10,42,35,.95),
+        rgba(10,42,35,.72),
+        rgba(10,42,35,.25)
+    ),
+    url("assets/images/csr-hero.jpeg");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+}
+
+.hero-content{
+    max-width:780px;
+}
+
+.eyebrow{
+    color:#ffd57e;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.hero h1{
+    font-size:clamp(48px,6vw,78px);
+    line-height:1.03;
+    margin:18px 0;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:18px;
+    color:#e0ece7;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.btn{
+    padding:14px 21px;
+    border-radius:5px;
+    font-weight:bold;
+    display:inline-block;
+    transition:.25s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.btn-primary{
+    background:var(--gold);
+    color:var(--dark);
+}
+
+.btn-outline{
+    border:1px solid rgba(255,255,255,.6);
+    color:white;
+}
+
+/* ================= IMPACT BAR ================= */
+
+.impact-bar{
+    background:white;
+    margin-top:-50px;
+    position:relative;
+    z-index:10;
+
+    width:min(1180px,92%);
+    margin-left:auto;
+    margin-right:auto;
+
+    border-radius:14px;
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+}
+
+.impact-stat{
+    padding:26px;
+    border-right:1px solid var(--border);
+}
+
+.impact-stat:last-child{
+    border:none;
+}
+
+.impact-stat strong{
+    display:block;
+    font-size:30px;
+    color:var(--green);
+}
+
+.impact-stat span{
+    font-size:12px;
+    color:var(--muted);
+}
+
+/* ================= GENERAL ================= */
+
+section{
+    padding:90px 0;
+}
+
+.section-tag{
+    font-size:11px;
+    font-weight:bold;
+    color:var(--green);
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.section-title{
+    color:var(--dark);
+    font-size:clamp(34px,4vw,56px);
+    line-height:1.1;
+    margin:10px 0 18px;
+}
+
+.section-lead{
+    max-width:850px;
+    color:var(--muted);
+    font-size:17px;
+}
+
+/* ================= SDG STORY ================= */
+
+.sdg-story{
+    background:white;
+}
+
+.story-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:65px;
+    align-items:center;
+}
+
+.story-image{
+    border-radius:18px;
+    overflow:hidden;
+    height:520px;
+}
+
+.story-image img{
+    height:100%;
+    object-fit:cover;
+}
+
+.story-content h3{
+    color:var(--dark);
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.story-content p{
+    color:var(--muted);
+}
+
+.story-list{
+    margin-top:25px;
+}
+
+.story-list div.story-row{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.story-number{
+    width:40px;
+    height:40px;
+    min-width:40px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:var(--green-light);
+    color:var(--green);
+    border-radius:50%;
+    font-weight:bold;
+}
+
+/* ================= IMPACT FLOW ================= */
+
+.impact-flow-section{
+    background:var(--dark);
+    color:white;
+}
+
+.impact-flow-section .section-title{
+    color:white;
+}
+
+.impact-flow-section .section-lead{
+    color:#d8e5df;
+}
+
+.impact-flow{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:12px;
+    margin-top:45px;
+}
+
+.flow-item{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    padding:25px 18px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.flow-icon{
+    font-size:34px;
+}
+
+.flow-item h3{
+    color:#ffd57e;
+    margin:10px 0;
+    font-size:17px;
+}
+
+.flow-item p{
+    font-size:12px;
+    color:#d6e4de;
+}
+
+/* ================= INITIATIVES ================= */
+
+.initiative-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.initiative-card{
+    background:white;
+    border-radius:16px;
+    overflow:hidden;
+    border:1px solid var(--border);
+    transition:.25s;
+}
+
+.initiative-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 40px rgba(0,0,0,.10);
+}
+
+.initiative-card img{
+    height:260px;
+    object-fit:cover;
+}
+
+.initiative-content{
+    padding:28px;
+}
+
+.initiative-content .tag{
+    font-size:11px;
+    color:var(--green);
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.initiative-content h3{
+    color:var(--dark);
+    font-size:25px;
+    margin:8px 0 10px;
+}
+
+.initiative-content p{
+    font-size:14px;
+    color:var(--muted);
+}
+
+/* ================= CORPORATE COMMUNICATION ================= */
+
+.communication{
+    background:#eef5f0;
+}
+
+.communication-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+    margin-top:40px;
+}
+
+.communication-image{
+    height:480px;
+    border-radius:16px;
+    overflow:hidden;
+}
+
+.communication-image img{
+    height:100%;
+    object-fit:cover;
+}
+
+.communication-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.communication-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    border:1px solid var(--border);
+}
+
+.communication-card .icon{
+    font-size:28px;
+}
+
+.communication-card h3{
+    margin:10px 0;
+    color:var(--dark);
+}
+
+.communication-card p{
+    font-size:13px;
+    color:var(--muted);
+}
+
+/* ================= STAKEHOLDER JOURNEY ================= */
+
+.journey{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:12px;
+    margin-top:45px;
+}
+
+.journey-step{
+    padding:25px 20px;
+    background:white;
+    border:1px solid var(--border);
+    border-radius:12px;
+}
+
+.journey-step span{
+    color:var(--green);
+    font-size:11px;
+    font-weight:bold;
+}
+
+.journey-step h3{
+    color:var(--dark);
+    margin:10px 0;
+}
+
+.journey-step p{
+    font-size:12px;
+    color:var(--muted);
+}
+
+/* ================= PHOTO STRIP ================= */
+
+.photo-strip{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:12px;
+    height:430px;
+    margin-top:40px;
+}
+
+.photo{
+    border-radius:14px;
+    overflow:hidden;
+    position:relative;
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.photo-label{
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+
+    padding:20px;
+
+    background:linear-gradient(
+        transparent,
+        rgba(0,0,0,.75)
+    );
+
+    color:white;
+    font-weight:bold;
+}
+
+/* ================= HOME CTA ================= */
+
+.home-cta{
+    background:var(--green-light);
+    padding:45px;
+    border-radius:18px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.home-cta h2{
+    color:var(--dark);
+    font-size:32px;
+    line-height:1.2;
+}
+
+.home-cta p{
+    color:var(--muted);
+    max-width:700px;
+    margin-top:10px;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    width:min(1180px,92%);
+    margin:30px auto 80px;
+
+    padding:70px 8%;
+    border-radius:20px;
+    text-align:center;
+
+    background:
+    linear-gradient(
+        rgba(18,59,54,.93),
+        rgba(18,59,54,.93)
+    ),
+    url("assets/images/solar-landscape.jpeg");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+}
+
+.cta h2{
+    font-size:42px;
+    line-height:1.1;
+    margin:12px auto;
+}
+
+.cta p{
+    max-width:700px;
+    margin:15px auto 25px;
+    color:#dce8e3;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:var(--dark2);
+    color:#b9cbc4;
+    padding:50px 0;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr repeat(3,1fr);
+    gap:30px;
+}
+
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+    font-weight:bold;
+}
+
+.footer-logo img{
+    width:55px;
+    background:white;
+    border-radius:50%;
+}
+
+footer h4{
+    color:white;
+    margin-bottom:15px;
+}
+
+footer a{
+    display:block;
+    font-size:13px;
+    margin:8px 0;
+}
+
+footer a:hover{
+    color:white;
+}
+
+.footer-note{
+    border-top:1px solid rgba(255,255,255,.12);
+    margin-top:30px;
+    padding-top:20px;
+    font-size:11px;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:950px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .story-grid,
+    .communication-grid{
+        grid-template-columns:1fr;
+    }
+
+    .impact-flow,
+    .journey{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .home-cta{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+}
+
+@media(max-width:650px){
+
+    .topbar .container{
+        flex-direction:column;
+        gap:4px;
+    }
+
+    .impact-bar{
+        grid-template-columns:1fr 1fr;
+        margin-top:0;
+    }
+
+    .impact-stat:nth-child(2){
+        border-right:none;
+    }
+
+    .initiative-grid,
+    .communication-content,
+    .impact-flow,
+    .journey,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .photo-strip{
+        grid-template-columns:1fr;
+        height:auto;
+    }
+
+    .photo{
+        height:250px;
+    }
+
+    section{
+        padding:60px 0;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    <div class="container">
+        <span>Community Partnerships • Climate Action • Responsible Growth</span>
+        <span>BESRI Renewables</span>
+    </div>
+</div>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<div class="container nav-container">
+
+    <!-- LOGO LINKS BACK TO HOME -->
+    <a href="index.html" class="logo">
+
+        <img src="assets/besri-logo.jpeg" alt="BESRI Renewables">
+
+        <div class="logo-text">
+            BESRI
+            <span>RENEWABLES</span>
+        </div>
+
+    </a>
+
+
+    <div class="nav-links">
+
+        <!-- HOME LINK -->
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About</a>
+        <a href="sdg13.html">Climate & SDG 13</a>
+        <a href="projects.html">Projects</a>
+
+        <a href="csr.html" class="active">CSR</a>
+
+        <a href="initiatives.html">Initiatives</a>
+        <a href="newsroom.html">Media</a>
+
+        <a href="contact.html" class="nav-button">
+            Contact
+        </a>
+
+    </div>
+
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+<div class="container hero-content">
+
+<div class="eyebrow">
+CSR & Community Partnerships
+</div>
+
+<h1>
+Building with communities, not just near them.
+</h1>
+
+<p>
+Renewable energy creates climate impact. Meaningful corporate
+communication ensures that communities can participate in the
+transition, understand its benefits and help shape the relationship
+between projects and the places where they operate.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#initiatives" class="btn btn-primary">
+Explore Our Initiatives
+</a>
+
+<a href="index.html" class="btn btn-outline">
+← Back to Home
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- IMPACT BAR -->
+
+<div class="impact-bar">
+
+<div class="impact-stat">
+<strong>450 MW</strong>
+<span>Renewable energy portfolio</span>
+</div>
+
+<div class="impact-stat">
+<strong>0.52 Mt</strong>
+<span>Annual CO₂e emissions avoided</span>
+</div>
+
+<div class="impact-stat">
+<strong>55%</strong>
+<span>Local participation across sites</span>
+</div>
+
+<div class="impact-stat">
+<strong>100%</strong>
+<span>Projects assessed for climate resilience</span>
+</div>
+
+</div>
+
+
+<!-- SDG STORY -->
+
+<section class="sdg-story">
+
+<div class="container story-grid">
+
+<div class="story-image">
+
+<img src="assets/images/solar-community.jpeg"
+alt="Renewable energy and community development">
+
+</div>
+
+<div class="story-content">
+
+<div class="section-tag">
+SDG 13 in Action
+</div>
+
+<h2 class="section-title">
+Climate action goes beyond clean electricity.
+</h2>
+
+<p class="section-lead">
+Renewable energy is one part of the climate transition.
+Long-term impact also depends on resilient infrastructure,
+informed communities and meaningful stakeholder participation.
+</p>
+
+<div class="story-list">
+
+<div class="story-row">
+<div class="story-number">1</div>
+<div>
+<h3>Generate Clean Energy</h3>
+<p>Renewable infrastructure contributes to a lower-carbon energy future.</p>
+</div>
+</div>
+
+<div class="story-row">
+<div class="story-number">2</div>
+<div>
+<h3>Reduce Climate Impact</h3>
+<p>Clean electricity contributes to avoided emissions and climate action.</p>
+</div>
+</div>
+
+<div class="story-row">
+<div class="story-number">3</div>
+<div>
+<h3>Build Climate Awareness</h3>
+<p>Climate literacy helps stakeholders understand the transition.</p>
+</div>
+</div>
+
+<div class="story-row">
+<div class="story-number">4</div>
+<div>
+<h3>Create Shared Value</h3>
+<p>Local participation helps connect renewable development with communities.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- IMPACT FLOW -->
+
+<section class="impact-flow-section" id="impact">
+
+<div class="container">
+
+<div class="section-tag" style="color:#ffd57e">
+Our Impact Model
+</div>
+
+<h2 class="section-title">
+From renewable energy to real-world climate impact.
+</h2>
+
+<p class="section-lead">
+Our approach connects infrastructure, environmental outcomes and
+stakeholder participation into one continuous climate action story.
+</p>
+
+<div class="impact-flow">
+
+<div class="flow-item">
+<div class="flow-icon">☀️</div>
+<h3>Renewable Project</h3>
+<p>Solar, wind and hybrid infrastructure.</p>
+</div>
+
+<div class="flow-item">
+<div class="flow-icon">⚡</div>
+<h3>Clean Electricity</h3>
+<p>Renewable generation supports the energy transition.</p>
+</div>
+
+<div class="flow-item">
+<div class="flow-icon">🌍</div>
+<h3>Lower Emissions</h3>
+<p>Clean power contributes to avoided carbon emissions.</p>
+</div>
+
+<div class="flow-item">
+<div class="flow-icon">🌱</div>
+<h3>Climate Resilience</h3>
+<p>Climate considerations integrated into project planning.</p>
+</div>
+
+<div class="flow-item">
+<div class="flow-icon">🤝</div>
+<h3>Community Value</h3>
+<p>Participation, awareness and local opportunity.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CSR INITIATIVES -->
+
+<section id="initiatives">
+
+<div class="container">
+
+<div class="section-tag">
+CSR Programmes
+</div>
+
+<h2 class="section-title">
+Impact that people can see and participate in.
+</h2>
+
+<p class="section-lead">
+Our initiatives connect corporate responsibility with visible,
+community-level outcomes and accessible communication.
+</p>
+
+<div class="initiative-grid">
+
+<div class="initiative-card">
+
+<img src="assets/images/local-workforce.jpeg"
+alt="Local workforce renewable energy">
+
+<div class="initiative-content">
+
+<div class="tag">LOCAL FUTURES</div>
+
+<h3>Local Jobs. Local Skills.</h3>
+
+<p>
+Supporting local employment and skills development so communities
+can participate in the growing clean-energy economy.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="initiative-card">
+
+<img src="assets/images/climate-literacy.jpeg"
+alt="Climate education and awareness">
+
+<div class="initiative-content">
+
+<div class="tag">CLIMATE LITERACY</div>
+
+<h3>Understanding Climate Action.</h3>
+
+<p>
+Making renewable energy and climate action more accessible through
+community learning and awareness initiatives.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="initiative-card">
+
+<img src="assets/images/community-meeting.jpeg"
+alt="Community meeting and stakeholder engagement">
+
+<div class="initiative-content">
+
+<div class="tag">COMMUNITY PARTNERSHIPS</div>
+
+<h3>Participation in Practice.</h3>
+
+<p>
+Structured dialogue gives communities opportunities to raise questions,
+share perspectives and participate in local discussions.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="initiative-card">
+
+<img src="assets/images/wind-india.jpeg"
+alt="Wind energy project">
+
+<div class="initiative-content">
+
+<div class="tag">BESRI LISTENS</div>
+
+<h3>Feedback Creates Accountability.</h3>
+
+<p>
+Accessible communication and feedback channels help ensure
+stakeholder concerns reach the right teams.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CORPORATE COMMUNICATION -->
+
+<section class="communication">
+
+<div class="container">
+
+<div class="section-tag">
+Corporate Communication
+</div>
+
+<h2 class="section-title">
+Every stakeholder needs a way to respond.
+</h2>
+
+<p class="section-lead">
+Corporate communication is most effective when it moves beyond
+announcements and creates genuine dialogue.
+</p>
+
+<div class="communication-grid">
+
+<div class="communication-image">
+
+<img src="assets/images/community-meeting.jpeg"
+alt="Community engagement meeting">
+
+</div>
+
+<div class="communication-content">
+
+<div class="communication-card">
+<div class="icon">🗣️</div>
+<h3>Community Dialogue</h3>
+<p>Consultations and regular meetings support two-way communication.</p>
+</div>
+
+<div class="communication-card">
+<div class="icon">📍</div>
+<h3>Information Access</h3>
+<p>Accessible local channels improve access to project information.</p>
+</div>
+
+<div class="communication-card">
+<div class="icon">📱</div>
+<h3>Direct Updates</h3>
+<p>Mobile and digital communication support timely project updates.</p>
+</div>
+
+<div class="communication-card">
+<div class="icon">💬</div>
+<h3>Feedback Loops</h3>
+<p>Feedback mechanisms connect stakeholder concerns with responses.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- STAKEHOLDER JOURNEY -->
+
+<section>
+
+<div class="container">
+
+<div class="section-tag">
+Stakeholder Journey
+</div>
+
+<h2 class="section-title">
+Listen. Inform. Consult. Participate. Respond.
+</h2>
+
+<p class="section-lead">
+A continuous engagement model helps communication remain relevant
+throughout the lifecycle of a renewable energy project.
+</p>
+
+<div class="journey">
+
+<div class="journey-step">
+<span>STEP 01</span>
+<h3>Listen</h3>
+<p>Understand local concerns and expectations.</p>
+</div>
+
+<div class="journey-step">
+<span>STEP 02</span>
+<h3>Inform</h3>
+<p>Share accessible and relevant project information.</p>
+</div>
+
+<div class="journey-step">
+<span>STEP 03</span>
+<h3>Consult</h3>
+<p>Create space for questions and discussion.</p>
+</div>
+
+<div class="journey-step">
+<span>STEP 04</span>
+<h3>Participate</h3>
+<p>Build structured community involvement.</p>
+</div>
+
+<div class="journey-step">
+<span>STEP 05</span>
+<h3>Respond</h3>
+<p>Maintain clear feedback and response mechanisms.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- IMPACT GALLERY -->
+
+<section style="background:white">
+
+<div class="container">
+
+<div class="section-tag">
+Impact Gallery
+</div>
+
+<h2 class="section-title">
+The transition is built by people.
+</h2>
+
+<div class="photo-strip">
+
+<div class="photo">
+
+<img src="assets/images/solar-community.jpeg"
+alt="Renewable infrastructure">
+
+<div class="photo-label">
+Renewable infrastructure creating long-term climate impact
+</div>
+
+</div>
+
+<div class="photo">
+
+<img src="assets/images/local-workforce.jpeg"
+alt="Local workforce">
+
+<div class="photo-label">
+Local skills and participation
+</div>
+
+</div>
+
+<div class="photo">
+
+<img src="assets/images/climate-literacy.jpeg"
+alt="Climate education">
+
+<div class="photo-label">
+Climate awareness and education
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- RETURN HOME -->
+
+<section>
+
+<div class="container">
+
+<div class="home-cta">
+
+<div>
+
+<div class="section-tag">
+Explore BESRI
+</div>
+
+<h2>
+Discover the bigger climate action story.
+</h2>
+
+<p>
+Return to the BESRI homepage to explore renewable projects,
+SDG 13 commitments and our corporate communication approach.
+</p>
+
+</div>
+
+<a href="index.html" class="btn btn-primary">
+← Return to Homepage
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FINAL CTA -->
+
+<div class="cta">
+
+<div class="section-tag" style="color:#ffd57e">
+Our Community Commitment
+</div>
+
+<h2>
+Climate action works best when everyone can participate.
+</h2>
+
+<p>
+BESRI connects renewable energy development, community partnerships
+and transparent corporate communication.
+</p>
+
+<a href="index.html" class="btn btn-primary">
+Explore BESRI →
+</a>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+
+<a href="index.html" class="footer-logo">
+
+<img src="assets/besri-logo.jpeg"
+alt="BESRI Renewables">
+
+<span>BESRI RENEWABLES</span>
+
+</a>
+
+<p style="margin-top:15px;font-size:13px">
+Powering India's transition through responsible renewable
+energy development and meaningful partnerships.
+</p>
+
+</div>
+
+<div>
+
+<h4>Company</h4>
+
+<a href="index.html">Home</a>
+<a href="about.html">About BESRI</a>
+<a href="projects.html">Our Projects</a>
+<a href="sdg13.html">Climate & SDG 13</a>
+
+</div>
+
+<div>
+
+<h4>CSR & Communities</h4>
+
+<a href="csr.html">CSR Overview</a>
+<a href="initiatives.html">Our Initiatives</a>
+<a href="community.html">Community Engagement</a>
+
+</div>
+
+<div>
+
+<h4>Media & Insights</h4>
+
+<a href="newsroom.html">Newsroom</a>
+<a href="impact.html">Impact Dashboard</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+</div>
+
+<div class="container footer-note">
+
+© 2026 BESRI Renewables. All rights reserved.
+Responsible growth. Transparent communication. Meaningful partnerships.
+
+</div>
+
+</footer>
+
+</body>
+</html>
